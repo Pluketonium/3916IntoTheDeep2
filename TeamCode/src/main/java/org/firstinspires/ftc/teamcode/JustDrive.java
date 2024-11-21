@@ -27,8 +27,8 @@ public class JustDrive extends CommandOpMode {
         );
         register(drive);
         drive.setDefaultCommand(driveCommand);
-        utils utils = new utils();
-        utils.bind(hardwareMap, this, driver, GamepadKeys.Button.LEFT_BUMPER, GamepadKeys.Button.RIGHT_BUMPER, "motor", "test1");
+       // utils utils = new utils();
+        //utils.bind(hardwareMap, this, driver, GamepadKeys.Button.LEFT_BUMPER, GamepadKeys.Button.RIGHT_BUMPER, "motor", "test1");
 
 
 
